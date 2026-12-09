@@ -1,5 +1,7 @@
 # Plan de rédaction par chapitre
 
+> **Statut (9 décembre 2026) : en sommeil.** Dernière activité : 9 septembre 2026. Avancement : 24/24 tranches et 6/6 jalons validés ; aucune suite engagée depuis. Ce plan reprendra sur décision de Marc.
+
 ## Unité de travail
 
 Une tranche = une lecture d'un chapitre. Une paire = Axx + Bxx sur le même sujet. Les fiches sont des missions locales prêtes à utiliser, pas des issues déjà créées sur GitHub.
